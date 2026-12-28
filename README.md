@@ -1,5 +1,6 @@
 # Uncertainty-aware polyp segmentation with SAM2-UNet and flip test-time augmentation
 
+
 Reproduction of [SAM2-UNet](https://github.com/WZH0120/SAM2-UNet) for polyp segmentation, extended at inference with four-view flip test-time augmentation (TTA) and pixel-wise uncertainty maps.
 
 **Authors:** Hameed Ur Rehman (Department of Computer Science, Air University, Islamabad, Pakistan) and Rida E Zehra Dars (DHA Suffa University, Karachi, Pakistan).
