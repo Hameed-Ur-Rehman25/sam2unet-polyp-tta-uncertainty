@@ -1,0 +1,8 @@
+ETIS-LaribPolypDB
+mDice:        0.778
+mIoU:         0.702
+S_{alpha}:    0.874
+F^{w}_{beta}: 0.736
+F_{beta}:     0.711
+E_{phi}:      0.889
+MAE:          0.019

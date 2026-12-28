@@ -1,0 +1,16 @@
+dataset,size,mean,count
+CVC-300,small,0.891,53
+CVC-300,medium,0.952,6
+CVC-300,large,0.979,1
+CVC-ClinicDB,small,0.841,29
+CVC-ClinicDB,medium,0.955,24
+CVC-ClinicDB,large,0.887,9
+CVC-ColonDB,small,0.801,227
+CVC-ColonDB,medium,0.897,109
+CVC-ColonDB,large,0.683,44
+ETIS-LaribPolypDB,small,0.741,141
+ETIS-LaribPolypDB,medium,0.883,37
+ETIS-LaribPolypDB,large,0.97,18
+Kvasir,small,0.889,21
+Kvasir,medium,0.965,40
+Kvasir,large,0.911,39

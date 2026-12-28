@@ -1,0 +1,8 @@
+CVC-ClinicDB
+mDice:        0.881
+mIoU:         0.828
+S_{alpha}:    0.924
+F^{w}_{beta}: 0.871
+F_{beta}:     0.857
+E_{phi}:      0.952
+MAE:          0.016

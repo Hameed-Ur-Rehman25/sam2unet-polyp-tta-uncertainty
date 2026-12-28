@@ -1,0 +1,45 @@
+Kvasir
+mDice:        0.918
+mIoU:         0.872
+S_{alpha}:    0.936
+F^{w}_{beta}: 0.911
+F_{beta}:     0.889
+E_{phi}:      0.956
+MAE:          0.023
+
+CVC-ClinicDB
+mDice:        0.881
+mIoU:         0.828
+S_{alpha}:    0.924
+F^{w}_{beta}: 0.871
+F_{beta}:     0.857
+E_{phi}:      0.952
+MAE:          0.016
+
+CVC-ColonDB
+mDice:        0.805
+mIoU:         0.731
+S_{alpha}:    0.876
+F^{w}_{beta}: 0.791
+F_{beta}:     0.798
+E_{phi}:      0.906
+MAE:          0.030
+
+CVC-300
+mDice:        0.890
+mIoU:         0.828
+S_{alpha}:    0.938
+F^{w}_{beta}: 0.875
+F_{beta}:     0.853
+E_{phi}:      0.959
+MAE:          0.009
+
+ETIS-LaribPolypDB
+mDice:        0.778
+mIoU:         0.702
+S_{alpha}:    0.874
+F^{w}_{beta}: 0.736
+F_{beta}:     0.711
+E_{phi}:      0.889
+MAE:          0.019
+

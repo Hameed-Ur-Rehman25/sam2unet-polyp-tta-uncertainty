@@ -1,0 +1,8 @@
+Kvasir
+mDice:        0.918
+mIoU:         0.872
+S_{alpha}:    0.936
+F^{w}_{beta}: 0.911
+F_{beta}:     0.889
+E_{phi}:      0.956
+MAE:          0.023

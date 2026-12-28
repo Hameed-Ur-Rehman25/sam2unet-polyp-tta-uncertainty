@@ -1,0 +1,8 @@
+CVC-300
+mDice:        0.890
+mIoU:         0.828
+S_{alpha}:    0.938
+F^{w}_{beta}: 0.875
+F_{beta}:     0.853
+E_{phi}:      0.959
+MAE:          0.009

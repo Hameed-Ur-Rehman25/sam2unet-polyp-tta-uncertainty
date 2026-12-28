@@ -1,0 +1,8 @@
+CVC-ColonDB
+mDice:        0.805
+mIoU:         0.731
+S_{alpha}:    0.876
+F^{w}_{beta}: 0.791
+F_{beta}:     0.798
+E_{phi}:      0.906
+MAE:          0.030

@@ -1,0 +1,6 @@
+dataset,precision,recall,dice,failures,n
+CVC-300,0.874,0.946,0.899,2,60
+CVC-ClinicDB,0.888,0.927,0.892,3,62
+CVC-ColonDB,0.834,0.837,0.815,41,380
+ETIS-LaribPolypDB,0.761,0.873,0.789,25,196
+Kvasir,0.948,0.93,0.928,4,100

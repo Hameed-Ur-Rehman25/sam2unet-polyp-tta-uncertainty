@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the original SAM2-UNet paper."
+title: "Uncertainty-aware polyp segmentation with SAM2-UNet and flip test-time augmentation"
+type: software
+authors:
+  - family-names: "Ur Rehman"
+    given-names: "Hameed"
+    affiliation: "Air University, Islamabad, Pakistan"
+  - family-names: "Dars"
+    given-names: "Rida E Zehra"
+    affiliation: "DHA Suffa University, Karachi, Pakistan"
+repository-code: "https://github.com/Hameed-Ur-Rehman25/sam2unet-polyp-tta-uncertainty"
